@@ -1,39 +1,24 @@
-
 # Synchronous FIFO Design Using Verilog HDL
 
 ## Overview
 
-This project presents the design and verification of an 8×8 Synchronous FIFO (First-In-First-Out) using Verilog HDL. The FIFO supports controlled data storage and retrieval using a single clock signal while maintaining the order of incoming data.
-
-The design includes write and read pointer management, Full and Empty status flag generation, and protection against overflow and underflow conditions.
+Design, simulation and FPGA implementation of an 8×4 synchronous FIFO (8 locations, 4-bit data) using Verilog HDL. Data is read in the same order it is written, using a single clock domain.
 
 ## Features
 
-- 8×8 FIFO memory organization
-- Single-clock synchronous operation
+- 8×4 FIFO memory organization
 - Write and read pointer management
 - Full and Empty flag generation
 - Overflow and underflow protection
 - Simultaneous read/write support
-- RTL schematic generation and simulation using Vivado
+- Clock divider for hardware observation
+- 4-bit output shown in binary on a multiplexed seven-segment display
 
-## Tools Used
+## Tools and Hardware
 
 - Verilog HDL
 - Xilinx Vivado
-
-## Project Structure
-
-```
-
-Synchronous-FIFO-Verilog
-│
-├── FIFO_schematic.png
-├── FIFO_vivado_sim.png
-├── Synchronous_FIFO_Report.pdf
-└── README.md
-
-```
+- EDGE Artix-7 FPGA board
 
 ## RTL Schematic
 
@@ -43,26 +28,23 @@ Synchronous-FIFO-Verilog
 
 ![Simulation Waveform](FIFO_vivado_sim.png)
 
+### Verification Scenarios
 
-## Verification Scenarios
+- FIFO fill and empty
+- Overflow and underflow protection
+- Simultaneous read and write
 
-- FIFO Fill Operation
-- FIFO Empty Operation
-- Overflow Protection
-- Underflow Protection
-- Simultaneous Read and Write Operation
+## FPGA Implementation
+
+The design was implemented and tested on the EDGE Artix-7 FPGA board.
 
 ## Future Enhancements
 
-- Parameterized FIFO design
-- Increased FIFO depth
-- Asynchronous FIFO implementation
-- FPGA hardware implementation
+- Parameterized width and depth
+- Asynchronous FIFO
 - Almost Full and Almost Empty flags
 
 ## Author
 
 **Priya Nageswari Karanam**
-
 ECE Undergraduate | RTL Design & Verification Enthusiast
-
